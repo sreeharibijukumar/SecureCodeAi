@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+# Environment & secrets (never commit)
+.env
+.env.*
+!.env.example
+# synthetic demo secrets used by the privacy-gateway demonstration
+!samples/demo_project/.env
+# Local data
+backend/data/*.db
+backend/storage/*
+!backend/storage/.gitkeep
+!backend/data/.gitkeep
+# Frontend
+frontend/node_modules/
+frontend/dist/
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.zip
